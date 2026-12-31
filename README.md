@@ -36,6 +36,8 @@ Rest the pointer on the circle to see what Claude is doing. Click it for every s
 - A reminder to stand up and to look away from the screen
 - For design work: a render-saved notice, a submission countdown, a warning when Revit or D5 are close to running out of memory
 
+**On from the start:** clipboard history, the Downloads and recent-files circle, the screenshot and export cards, and the standing-up reminder. Turn any of them off under right-click, then Settings. The app also takes the shortcut Ctrl+Alt+Space (or Ctrl+Alt+Shift+Space if that is taken) to open its panel.
+
 **Off until you switch them on** (right-click, then Settings): the volume and brightness bars, Notes, and the System page. The volume bar uses a keyboard hook for the volume keys and can turn headphones down to 35%. The brightness bar hides Windows' own pop-up.
 
 ## You need
