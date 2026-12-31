@@ -1,0 +1,8 @@
+bin/
+obj/
+app/
+data/
+*.log
+*.zip
+*.dat
+*.user
